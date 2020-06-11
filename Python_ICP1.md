@@ -19,8 +19,9 @@
 ### 2. Performing Deletion of 2 characters and reversing the resultant string for a given input string. 
        Step1: Reading input string from the terminal and store it in a variable. 
        Step2: In another variable, taking 3 characters starting from index 0 i.e taking the characters of 0,1,2 indexes 
-              and appending it to the string from index 5 till the last character of the string.
-       Step3: Display the resultant string.
+              and appending it to the string from index 5 till the last character of the string. This deletes the string 
+              at 3,4 indexes.
+       Step3: Display the resultant string in reverse order.
        
        Performing Arithmetic Operations on two numbers.
        Step1: Reading two numbers as input from the terminal and store it in a variable.
