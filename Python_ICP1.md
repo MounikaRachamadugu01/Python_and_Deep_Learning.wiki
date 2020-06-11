@@ -15,7 +15,7 @@ In Python2, division operation gives you the nearest whole number.
 In Python3, division operation gives you the expected result.
 4) Iteration:
 In Python2, xrange() function is used to perform iterations.
-In Python2, range() function is introduced to perform iterations.
+In Python3, range() function is introduced to perform iterations.
 
 ##  Performing Deletion of 2 characters and reversing the resultant string for a given input string.
  
