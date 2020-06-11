@@ -36,6 +36,7 @@ Step2: Convert the input numbers into integer data type.
 
 Step3: Using the corresponding arithmetic operator with the two numbers, we get the related arithmetic operation 
 like addition, subtraction, multiplication, division, modulus and exponent on them.
+![](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP1/Source/Screenshot_ArithmeticOps.PNG)
 
 ![](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP1/Output/Output_ArithmeticOps.PNG)
 
