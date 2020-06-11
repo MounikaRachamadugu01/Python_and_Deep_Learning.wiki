@@ -17,7 +17,7 @@ In Python3, division operation gives you the expected result.
 In Python2, xrange() function is used to perform iterations.
 In Python3, range() function is introduced to perform iterations.
 
-##  Performing Deletion of 2 characters and reversing the resultant string for a given input string.
+##  Performing deletion of 2 characters and reversing the resultant string for a given input string.
  
 Step1: Reading input string from the terminal and store it in a variable. 
 
