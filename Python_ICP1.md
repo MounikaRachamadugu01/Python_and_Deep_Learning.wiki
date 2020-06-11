@@ -21,7 +21,7 @@ In Python2, range() function is introduced to perform iterations.
  
 Step1: Reading input string from the terminal and store it in a variable. 
 
-Step2: In another variable, taking 3 characters starting from index 0 i.e taking the characters of 0,1,2 indexes and appending it to the string from index 5 till the last character of the string. This deletes the string at 3,4 indexes.
+Step2: In another variable, using slicing concept taking 3 characters starting from index 0 i.e taking the characters of 0,1,2 indexes and appending it to the string from index 5 till the last character of the string. This deletes the characters at 3,4 indexes.
 
 Step3: Display the resultant string in reverse order.
 
