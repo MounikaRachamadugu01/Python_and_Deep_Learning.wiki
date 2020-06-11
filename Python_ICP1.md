@@ -23,7 +23,6 @@
               at 3,4 indexes.
        Step3: Display the resultant string in reverse order.
        ![](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP1/Output/Output_DeleteReverse.PNG)
-      
        
        Performing Arithmetic Operations on two numbers.
        Step1: Reading two numbers as input from the terminal and store it in a variable.
