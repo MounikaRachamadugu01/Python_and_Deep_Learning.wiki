@@ -22,17 +22,20 @@
               and appending it to the string from index 5 till the last character of the string. This deletes the string 
               at 3,4 indexes.
        Step3: Display the resultant string in reverse order.
+       ![](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP1/Output/Output_DeleteReverse.PNG)
        
        Performing Arithmetic Operations on two numbers.
        Step1: Reading two numbers as input from the terminal and store it in a variable.
        Step2: Convert the input numbers into integer data type.
        Step3: Using the corresponding arithmetic operator with the two numbers, we get the related arithmetic operation 
               like addition, subtraction, multiplication, division, modulus and exponent on them.
+       ![](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP1/Output/Output_ArithmeticOps.PNG)
 
 ### 3. Replacing each occurrence of ‘python’ with ‘pythons’ without using regex
        Step1: Reading input string from the terminal and store it in a variable.
        Step2: Using the built-in replace() function, replace the word 'python' with 'pythons'
        The syntax of replace() function to replace each occurrence is: string.replace(old_value,new_value)
+       ![](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP1/Output/Output_Replace.PNG)
 
 
 
