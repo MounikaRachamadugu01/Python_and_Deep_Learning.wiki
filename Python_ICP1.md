@@ -2,7 +2,7 @@
 
  ## Below are the tasks done as part of ICP1:
 
-  Differences between Python 2 and Python 3 version:
+  ## Differences between Python 2 and Python 3 version:
        1) Print Statement:
           In Python2, Print is a statement rather than a function.
           In Python3, Print statement is a built-in function where the text is enclosed in the parenthesis.
@@ -16,7 +16,7 @@
           In Python2, xrange() function is used to perform iterations.
           In Python2, range() function is introduced to perform iterations.
 
-   Performing Deletion of 2 characters and reversing the resultant string for a given input string. 
+   ## Performing Deletion of 2 characters and reversing the resultant string for a given input string. 
        Step1: Reading input string from the terminal and store it in a variable. 
        Step2: In another variable, taking 3 characters starting from index 0 i.e taking the characters of 0,1,2 indexes 
               and appending it to the string from index 5 till the last character of the string. This deletes the string 
