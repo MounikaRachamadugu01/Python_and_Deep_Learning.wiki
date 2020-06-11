@@ -16,6 +16,25 @@
        In Python2, xrange() function is used to perform iterations.
        In Python2, range() function is introduced to perform iterations.
 
+### 2. Performing Deletion of 2 characters and reversing the resultant string for a given input string. 
+       Step1: Reading input string from the terminal and store it in a variable. 
+       Step2: In another variable, taking 3 characters starting from index 0 i.e taking the characters of 0,1,2 indexes 
+              and appending it to the string from index 5 till the last character of the string.
+       Step3: Display the resultant string.
+       
+       Performing Arithmetic Operations on two numbers.
+       Step1: Reading two numbers as input from the terminal and store it in a variable.
+       Step2: Convert the input numbers into integer data type.
+       Step3: Using the corresponding arithmetic operator with the two numbers, we get the related arithmetic operation 
+              like addition, subtraction, multiplication, division, modulus and exponent on them.
+
+### 3. Replacing each occurrence of ‘python’ with ‘pythons’ without using regex
+       Step1: Reading input string from the terminal and store it in a variable.
+       Step2: Using the built-in replace() function, replace the word 'python' with 'pythons'
+       The syntax of replace() function to replace each occurrence is: string.replace(old_value,new_value)
+
+
+
 
 
 
