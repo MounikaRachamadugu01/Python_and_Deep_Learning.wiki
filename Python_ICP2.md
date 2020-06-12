@@ -12,7 +12,10 @@ Step3: Using a for loop, every element in lbs_list[] is stored in a i variable a
 kgs = round(i*0.454, 2). This round function is used to round the float result.
 Each kgs variable is added to the kgs_list and the loop iterates till the end of lbs_list weights.
 
-Step 4: Converted Kilogram weights are printed
+Step 4: Read and Stored lbs weights are printed.
+
+Step 5: Corresonding converted Kilogram weights are printed
+
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Source/Question1_Code.PNG]]
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Output/Output1.PNG]]
 
