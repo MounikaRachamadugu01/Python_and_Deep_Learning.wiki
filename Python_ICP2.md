@@ -16,7 +16,7 @@ Step 4: Converted Kilogram weights are printed
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Source/Question1_Code.PNG]]
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Output/Output1.PNG]]
 
-Returning every other char of a given string starting with first using a function named “string_alternative”
+### Returning every other char of a given string starting with first using a function named “string_alternative”
 
 Step1: Taking the input string the user through the terminal 
 
@@ -27,15 +27,15 @@ Step3: string_alternative method returns a value. This value is displayed as out
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Source/Question2_Code.PNG]]
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Output/Output2.PNG]]
 
-Finding the word count in a file for each line and then displaying the output. Finally storing the output back to the file.
+### Finding the word count in a file for each line and then displaying the output. Finally storing the output back to the file.
 
 Step1: A Text file is created in the project folder and Some data is written to it.
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Source/WordCount.txt]]
+
+![](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Source/WordCount.txt)
  
 Step2: Creating a dictionary to store the words in the text file. Using a for loop ,the words in the file are splited and stored in a variable word and every word stored in it is verified with the words in the dictionary. If the word is already present in the dictionary, then variable value will be incremented and if the Word is not written in the dictionary,variable is set to 1. 
 
 Step-3:All the word count will be written to a new output file.
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Output/output.txt]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Source/Question3_Code.PNG]]
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Output/Output3.PNG]]
