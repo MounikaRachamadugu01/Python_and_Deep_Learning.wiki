@@ -30,7 +30,7 @@ Step3: string_alternative method returns a value. This value is displayed as out
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Source/Question2_Code.PNG]]
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP2/Output/Output2.PNG]]
 
-### Finding the word count in a file for each line and then displaying the output. Finally storing the output back to the file.
+### Finding the word count in a file for each line and finally storing the output back to the another file.
 
 Step1: A Text file is created in the project folder and data is written to it.
  
