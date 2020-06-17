@@ -2,9 +2,9 @@
 
 ## Below are the tasks done as part of ICP3:
 
-Task 1: Implementing basic properties like declaring a class, inheriting a class and invoking members of class in python
+## Task 1: Implementing basic properties like declaring a class, inheriting a class and invoking members of class in python
 
-Implementation:
+### Implementation:
 
 First, creating a class employee. In this class, defined variables (no of employees and employee salary) and a constructor.
 In this constructor class,  members name, family, salary, department of employee values are initialized.
@@ -13,19 +13,19 @@ Creating class Fulltime Employee and inherited all the properties if employee cl
 Then Creating instances for employee class and Fulltime Employee class and called member functions of this classes.
 Display total number of employees and invoking average salary to display average salary.
 
-Code:
+### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Source/Question1_Code1.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Source/Question1_Code2.PNG]]
 
-Output:
+### Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Output/Question1_Output.PNG]]
 
-Task 2: Web Scraping
+## Task 2: Web Scraping
 
-Implementation:
+### Implementation:
 
 Importing BeautifulSoup and requests libraries.
 Creating a variable to store the url of the wiki page, create a list to store all the href links in the page.
@@ -35,21 +35,21 @@ Using for loop to find all the links in the page with (‘a’ tag) and store al
 Finally, save all the links to a file. 
 
 
-Code:
+### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Source/Question2_Code1.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Source/Question2_Code2.PNG]]
 
-Output:
+### Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Output/Question2_Output1.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Output/Question2_Output2.PNG]]
 
-Task3: Numpy task
+## Task3: Numpy task
 
-Implementation:
+### Implementation:
 
 Importing numpy libraries.
 Declaring a random vector of array size 20 and values from range 1 to 20.
@@ -58,11 +58,11 @@ Finding the maximum value in a row and replace those values with 0.
 Display the replaced 4 by 5 array.
 
 
-Code:
+### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Source/Question3_Code.PNG]]
 
-Output:
+### Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP3/Output/Question3_Output.PNG]]
 
