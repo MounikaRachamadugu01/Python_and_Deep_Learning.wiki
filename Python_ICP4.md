@@ -6,6 +6,12 @@
 
 ### Class ID: 37
 
+## Software Requirements:
+  # IDE : 
+PyCharm
+# Version Control:
+Github
+
 ## Overview of Python Lesson 4:
 
 To implement Classification algorithms, Scikit learn and Advanced concept related to machine learning algorithm like overfitting, underfitting, cross validation, evaluation for clustering methods
@@ -26,7 +32,7 @@ Observation: The correlation score between the columns is 0.54 which gives high 
 
 ### Code:
 
-### Code Links:
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/InputCode_Images/correlation.PNG]]
 
 ### Output:
 
@@ -49,7 +55,7 @@ Displaying classification report for the test and predicated data.
 
 ### Code:
 
-### Code Links:
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/InputCode_Images/naivebayes.PNG]]
 
 ### Output:
 
@@ -73,10 +79,15 @@ Observations: From task2 and task3 data, SVM linear method has a high accuracy s
 
 ### Code:
 
-### Code Links:
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/InputCode_Images/svm_linear.PNG]]
 
 ### Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/Output_Images/svm_linear.PNG]]
 
+## Below is the Source Code:
+
+ [ICP Source Code](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/tree/master/Python_ICP4/Source)
+
+## Below is the Video:
 [Click here for the ICP Video](https://www.loom.com/share/17b152ff21f34c85933b2afeb87b3335)
