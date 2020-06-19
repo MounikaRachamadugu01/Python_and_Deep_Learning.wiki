@@ -7,10 +7,8 @@
 ### Class ID: 37
 
 ## Software Requirements:
-  # IDE : 
-PyCharm
-# Version Control:
-Github
+  ### IDE : PyCharm
+  ### Version Control: Github
 
 ## Overview of Python Lesson 4:
 
