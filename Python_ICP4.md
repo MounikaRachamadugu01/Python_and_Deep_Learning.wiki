@@ -7,8 +7,9 @@
 ### Class ID: 37
 
 ## Software Requirements:
-  ### IDE : PyCharm
-  ### Version Control: Github
+  **IDE**: _PyCharm_
+
+  **Version Control**: _Github_
 
 ## Overview of Python Lesson 4:
 
@@ -16,9 +17,9 @@ To implement Classification algorithms, Scikit learn and Advanced concept relate
 
 ## Below are the tasks done as part of ICP4:
 
-### Task1: Find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class. Do you think we should keep this feature?
+### Task 1: Find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class. Do you think we should keep this feature?
 
-Implementation:
+### Implementation:
 
 Importing Pandas Library and  creating dataset for train data.
 
@@ -37,9 +38,9 @@ Observation: The correlation score between the columns is 0.54 which gives high 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/Output_Images/correlation.PNG]]
 
 
-### Task2:
+### Task 2: Implementing Naive Bayes method using scikit-learn library for the given dataset and evaluate the model.
 
-### Implementation: Implementing Naive Bayes method using scikit-learn library for the given dataset and evaluate the model.
+### Implementation:
 
 In this task, importing scikit learn library and created dataset from the given csv data file.
 
@@ -59,7 +60,7 @@ Displaying classification report for the test and predicated data.
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/Output_Images/naivebayes.PNG]]
 
-### Task3: Implementing linear SVM method using scikit-learn library for the given dataset and evaluate the model. With which algorithm you got better accuracy and why?
+### Task 3: Implementing linear SVM method using scikit-learn library for the given dataset and evaluate the model. With which algorithm you got better accuracy and why?
 
 ### Implementation:
 
