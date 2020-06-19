@@ -6,13 +6,13 @@
 
 ### Class ID: 37
 
+## Overview of Python Lesson 4:
+
+To implement Classification algorithms, Scikit learn and Advanced concept related to machine learning algorithm like overfitting, underfitting, cross validation, evaluation for clustering methods
+
 ## Below are the tasks done as part of ICP4:
 
-### Task1:
-
-### Implementation:
-
-Find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class. Do you think we should keep this feature?
+### Task1: Find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class. Do you think we should keep this feature?
 
 Implementation:
 
@@ -30,17 +30,18 @@ Observation: The correlation score between the columns is 0.54 which gives high 
 
 ### Output:
 
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/Output_Images/correlation.PNG]]
 
 
 ### Task2:
 
-### Implementation:
+### Implementation: Implementing Naive Bayes method using scikit-learn library for the given dataset and evaluate the model.
 
 In this task, importing scikit learn library and created dataset from the given csv data file.
 
 Creating x and y frames for the model.
 
-Spliting the data into training and testing data for the model and using GaussianNB() object model to implement Navy Bayes algorithm.
+Spliting the data into training and testing data for the model and using GaussianNB() object model to implement Naive Bayes algorithm.
 
 Finding predictions using the data and accuracy score from the test data and predicted data.
 
@@ -52,7 +53,9 @@ Displaying classification report for the test and predicated data.
 
 ### Output:
 
-### Task3:
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/Output_Images/naivebayes.PNG]]
+
+### Task3: Implementing linear SVM method using scikit-learn library for the given dataset and evaluate the model. With which algorithm you got better accuracy and why?
 
 ### Implementation:
 
@@ -73,5 +76,7 @@ Observations: From task2 and task3 data, SVM linear method has a high accuracy s
 ### Code Links:
 
 ### Output:
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP4/Documentation/Output_Images/svm_linear.PNG]]
 
 [Click here for the ICP Video](https://www.loom.com/share/17b152ff21f34c85933b2afeb87b3335)
