@@ -17,17 +17,17 @@ Review Regression Techniques
 
 ### Task1: Delete all the outlierdata for the GarageArea field (for the given data set train.csv).
 
-#### Implementation:
+### Implementation:
 
 
 
-#### Code:
-
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP5/Documentation/InputCode_Images/plot_part1.PNG]]
+### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP5/Documentation/InputCode_Images/plot_part1.PNG]]
 
-#### Output:
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP5/Documentation/InputCode_Images/plot_part1.PNG]]
+
+### Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP5/Documentation/OutputImages/Plot_data.PNG]]
 
@@ -38,17 +38,17 @@ Review Regression Techniques
 
 ### Task2: Create Multiple Regression for the “wine quality” dataset. In this data set “quality” is the target label.Evaluate the model using RMSE and R2 score.
 
-#### Implementation:
+### Implementation:
 
 
 
-#### Code:
+### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP5/Documentation/InputCode_Images/mr_part1.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP5/Documentation/InputCode_Images/mr_part2.PNG]]
 
-#### Output:
+### Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP5/Documentation/OutputImages/MR_1.PNG]]
 
