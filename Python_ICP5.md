@@ -54,4 +54,6 @@ Review Regression Techniques
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP5/Documentation/OutputImages/MR_2.PNG]]
 
+[Click here for ICP5 Source Code](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/tree/master/Python_ICP5/Source)
 
+[Click here for ICP5 Video ](https://www.loom.com/share/b865b3db5a874a18909d257c5cea58ae)
