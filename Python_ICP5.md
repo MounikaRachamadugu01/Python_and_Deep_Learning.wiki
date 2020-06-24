@@ -19,11 +19,15 @@ Review Regression Techniques
 
 ### Implementation:
 
-Load the data and read the columns which are required Garagearea and Saleprice fields.
+Load the data and read the columns which are required for Garagearea and Saleprice fields.
+
+Display the data size before outlining.
 
 Using matplotlib library, implement the scatter plot for Garage Area and SalesPrice data before deleting the outliner data.
 
 Using Z-score then modify the data by deleting outliners.
+
+Display the data size before outlining.
 
 Finally, plot the data for Garage Area and SalesPrice after deleting the outliners.
 
