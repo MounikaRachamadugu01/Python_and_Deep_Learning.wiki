@@ -1,10 +1,10 @@
 # Welcome to the Python_and_Deep_Learning ICP5 wiki by:
 
-### Mounika Rachamadugu
+#### Mounika Rachamadugu
 
-### Student ID: 16297401
+#### Student ID: 16297401
 
-### Class ID: 37
+#### Class ID: 37
 
 ## Software Requirements:
   **IDE**: _PyCharm_
@@ -17,14 +17,39 @@
 ## Task:
 
 
-Implementation:
+## Implementation:
 
 
-Code:
+## Code: 
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/3.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/4.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/5.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/6.PNG]]
 
 
 
-Output:
+## Output: 
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/elbow_plot.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/pcakmeans_plot.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/scalingpcakmeans_plot.PNG]]
+
 
 ## [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Source/KMeans.py)
 
