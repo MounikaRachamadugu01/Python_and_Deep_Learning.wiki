@@ -82,6 +82,10 @@ Find the Score after scaling for silhoutte score in the below image:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/scalingpcakmeans_plot.PNG]]
 
+### Conclusion:
+
+#### For the given dataset, Silhoutte score with PCA and K-Means is higher than the Silhoutte score after scaling and Silhoutte score with Scaling, PCA and K-Means.
+
 
 ## [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Source/KMeans.py)
 
