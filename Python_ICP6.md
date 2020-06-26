@@ -48,7 +48,9 @@
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/4.PNG]]
 
 #### Output:
-Find the Score after scaling for silhoutte score in the below image:
+
+##### Find the Score after scaling for silhoutte score in the below image:
+
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
 
 ### 4. Apply PCA on the actual data set and scaled data 
