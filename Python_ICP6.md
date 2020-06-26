@@ -16,7 +16,7 @@
 
 ## Task Implementation:
 
-### 1.Loading the data set using pandas library. Remove null values for each data set and replace with the mean value. 
+### 1. Loading the data set using pandas library. Remove null values for each data set and replace with the mean value. 
 
 #### Code: 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/1.PNG]]
