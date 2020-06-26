@@ -30,10 +30,16 @@
 
 2. Using elbow method, find the number of clusters in k-means algorithm and find Silhoutte score
 
-## Code:
+## Code: 
+
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/3.PNG]]
 
 ## Output:
+
+Find the Actual score for silhoutte score in the below image:
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
+
+Plot: Here we find the optimum value for number of clusters is 3. So k in k-means is determined as 3.
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/elbow_plot.PNG]]
 
 3. Apply Scaling for the data and Calculate the Silhoutte Score
@@ -42,6 +48,7 @@
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/4.PNG]]
 
 ## Output:
+Find the Score after scaling for silhoutte score in the below image:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
 
 4. Apply PCA on the actual data set and scaled data 
@@ -55,16 +62,20 @@
    Apply K-Means algorithm using Scaling, PCA and K-Means.
 
 ## Code:  
+Find Code for PCA and K-Means in the below image:
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/5.PNG]]
+Find Code for Scaling, PCA and K-Means in the below image:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/6.PNG]]
 
 
 
 ## Output: 
+Find the Score with PCA and K-Means, Score with Scaling, PCA and K-Means for silhoutte score in the below image:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
 
 
 
-## Plots for the bonus questions:
+## Visualizations for the bonus questions:
 
 ### Plot for PCA and K-Means
 
