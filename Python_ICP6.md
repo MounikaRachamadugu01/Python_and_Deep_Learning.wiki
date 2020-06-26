@@ -14,10 +14,9 @@
 ## Overview of Python Lesson 5:  
    Clustering using K-Means and Dimension Reduction using PCA.
 
-## Task:
+## Task Implementation:
 
-
-## Implementation:
+  1. Loading the data set using pandas library. Remove null values for each data set and replace with the mean value. 
 
 
 ## Code: 
@@ -26,7 +25,22 @@
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/2.PNG]]
 
+## Output:
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/2.PNG]]
+
+ 2. Using elbow method, find the number of clusters in k-means algorithm
+
+## Code:
+
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/3.PNG]]
+
+## Output:
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/elbow_plot.PNG]]
+
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/4.PNG]]
 
@@ -38,9 +52,7 @@
 
 ## Output: 
 
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/1.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/2.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
 
