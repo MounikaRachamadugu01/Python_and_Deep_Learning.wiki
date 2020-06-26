@@ -16,49 +16,61 @@
 
 ## Task Implementation:
 
-  1. Loading the data set using pandas library. Remove null values for each data set and replace with the mean value. 
-
+1. Loading the data set using pandas library. Remove null values for each data set and replace with the mean value. 
 
 ## Code: 
-
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/1.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/2.PNG]]
 
 ## Output:
-
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/1.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/2.PNG]]
 
- 2. Using elbow method, find the number of clusters in k-means algorithm
+2. Using elbow method, find the number of clusters in k-means algorithm and find Silhoutte score
 
 ## Code:
-
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/3.PNG]]
 
 ## Output:
-
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/elbow_plot.PNG]]
 
+3. Apply Scaling for the data and Calculate the Silhoutte Score
 
+## Code:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/4.PNG]]
 
+## Output:
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
+
+4. Apply PCA on the actual data set and scaled data 
+
+## Code:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/5.PNG]]
 
+## Bonus Task:
+
+5. Apply K-Means algorithm on PCA and K-Means
+   Apply K-Means algorithm using Scaling, PCA and K-Means.
+
+## Code:  
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/6.PNG]]
 
 
 
 ## Output: 
-
-
-
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/elbow_plot.PNG]]
+
+
+## Plots for the bonus questions:
+
+### Plot for PCA and K-Means
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/pcakmeans_plot.PNG]]
+
+### Plot for Scaling, PCA and K-Means
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/scalingpcakmeans_plot.PNG]]
 
