@@ -1,15 +1,15 @@
 # Welcome to the Python_and_Deep_Learning ICP5 wiki by:
 
-#### Mounika Rachamadugu
+#### _Mounika Rachamadugu_
 
-#### Student ID: 16297401
+#### _Student ID: 16297401_
 
-#### Class ID: 37
+#### _Class ID: 37_
 
 ## Software Requirements:
-  **IDE**: _PyCharm_
+  _**IDE**: PyCharm_
 
-  **Version Control**: _Github_
+ _**Version Control**: Github_
 
 ## Overview of Python Lesson 5:  
    Clustering using K-Means and Dimension Reduction using PCA.
