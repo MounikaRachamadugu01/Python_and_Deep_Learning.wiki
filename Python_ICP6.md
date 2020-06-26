@@ -60,14 +60,16 @@ Find the Score after scaling for silhoutte score in the below image:
 
 ### 5. Apply K-Means algorithm on PCA and K-Means, Apply K-Means algorithm using Scaling, PCA and K-Means.
 
-#### Code:  
+#### Code: 
+ 
 ##### Find Code for PCA and K-Means in the below image:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/5.PNG]]
-#####Find Code for Scaling, PCA and K-Means in the below image:
+
+##### Find Code for Scaling, PCA and K-Means in the below image:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/InputCode_Images/6.PNG]]
 
 #### Output: 
-Find the Score with PCA and K-Means, Score with Scaling, PCA and K-Means for silhoutte score in the below image:
+##### Find the Score after PCA and K-Means, Score after Scaling, PCA and K-Means for silhoutte score in the below image:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP6/Documentation/Output_Images/3.PNG]]
 
 ### Visualizations for the bonus questions:
