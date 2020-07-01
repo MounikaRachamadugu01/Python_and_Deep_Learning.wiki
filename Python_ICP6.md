@@ -1,4 +1,4 @@
-# Welcome to the Python_and_Deep_Learning ICP5 wiki by:
+# Welcome to the Python_and_Deep_Learning ICP6 wiki by:
 
 #### _Mounika Rachamadugu_
 
@@ -11,7 +11,7 @@
 
  _**Version Control**: Github_
 
-## Overview of Python Lesson 5:  
+## Overview of Python Lesson 6:  
    #### Clustering using K-Means and Dimension Reduction using PCA.
 
 ## Task Implementation:
