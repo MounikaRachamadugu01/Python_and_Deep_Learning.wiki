@@ -55,6 +55,8 @@
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/bs.PNG]]
 
+##### input.txt file
+
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/input.PNG]]
 
 
@@ -68,7 +70,7 @@
 
 ##### Output:
 
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/tokensw.PNG]]
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/tokenw.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/tokens.PNG]]
 
@@ -91,9 +93,9 @@
 
 ##### Output:
 
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/pstem.PNG]]
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/psstem.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/lstem.PNG]]
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/lsstem.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/sstem.PNG]]
 
@@ -115,7 +117,7 @@
 
 ##### Output:
 
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/trigram.PNG]]
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/Python_ICP7/Documentation/Output_Images/trigrams.PNG]]
 
 #### Named Entity Recognition:
 
