@@ -7,7 +7,7 @@
 #### _Class ID: 37_
 
 ## Software Requirements:
-  _**IDE**: Google Colab Python Data Science Handbook
+  _**IDE**: Google Colab Python Data Science Handbook_
 
  _**Version Control**: Github_
 
