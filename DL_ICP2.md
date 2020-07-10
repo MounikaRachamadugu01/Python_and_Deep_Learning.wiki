@@ -22,13 +22,8 @@
 ### Implementation:
 
 1.
-Take loss and loss values using the history object from the given code to plot object.
-Take accuracy and value_accuracy and plotted the graph.
-Plotted graph for both loss and accuracy
 
-2.
-Took 50th index value of the test data to find out the predictions and Applied predict_classes on the 50th index value of test data then plotted graph on that value which is 6th value in the class.
-
+2. Used 100th index value of the test data to find out the predictions and then plotted graph on that value where the predicted digit is 6.
 
 ### Code:
 
