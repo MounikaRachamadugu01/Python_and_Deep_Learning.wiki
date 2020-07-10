@@ -40,7 +40,7 @@ We had used 2 hidden layers and Relu activation. Try to change the number of hid
 
 ### Implementation:
 
-Added two more hidden layers with sigmoid activation.
+Added two hidden layers and sigmoid activation.
 
 ### Code:
 
