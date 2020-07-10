@@ -12,10 +12,17 @@
  _**Version Control**: Github_
 
 ## Overview of Lesson:  
-   #### Kersas Basics.
+   #### Basics in Keras.
 
-## Implementation:
+## Task:
 
+
+
+
+####[Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/tree/master/DL_ICP2/Source%20Code)
+
+
+####[Click here for ICP Video ](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/tree/master/DL_ICP2/Documentation/Video)
 ### Task1:  Use the use case in the class and Add more Dense layers to the existing code and check how the accuracy changes.
 
 Using pandas, loading the dataset.
