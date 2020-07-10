@@ -19,6 +19,17 @@
 1. Using the history object in the source code, plot the loss and accuracy for both training data and validation data.
 2. Plot one of the images in the test data, and then do inferencing to check what isthe prediction of the model on that single image in the test data
 
+### Implementation:
+
+1.
+Take loss and loss values using the history object from the given code to plot object.
+Take accuracy and value_accuracy and plotted the graph.
+Plotted graph for both loss and accuracy
+
+2.
+Took 50th index value of the test data to find out the predictions and Applied predict_classes on the 50th index value of test data then plotted graph on that value which is 6th value in the class.
+
+
 ### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/InputCode_Images/1%262.PNG]]
