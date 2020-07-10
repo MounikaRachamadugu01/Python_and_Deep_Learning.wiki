@@ -54,6 +54,10 @@ It was observed that loss has been very slightly increased and accuracy has been
 
 Run the same code without scaling the images, how the accuracy changes?
 
+### Implementation:
+
+Removed the scaling values from the given source code
+
 ### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/InputCode_Images/4.PNG]]
