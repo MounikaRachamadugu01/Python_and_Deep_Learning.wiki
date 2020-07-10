@@ -22,7 +22,7 @@
 ### Implementation:
 
 1. Loading the data and processing the data.
-   Creating the model and evaluating the model to find load and accuracy.
+   Creating the model and evaluating the model to find loss and accuracy.
    Plotting the graph for loss and accuracy.
 2. Used 100th index value of the test data to find out the predictions and then plotted graph on that value where the predicted digit is 6.
 
