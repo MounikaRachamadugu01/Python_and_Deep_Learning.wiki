@@ -46,6 +46,8 @@ We had used 2 hidden layers and Relu activation. Try to change the number of hid
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/Output_Images/3.PNG]]
 
+### Observation: It was observed that loss has been increased and accuracy has been decreased.
+
 ## Task4:
 
 Run the same code without scaling the images, how the accuracy changes?
@@ -57,6 +59,8 @@ Run the same code without scaling the images, how the accuracy changes?
 ### Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/Output_Images/4.PNG]]
+
+### Observation: Without Scaling it was observed that loss has been increased and accuracy has been decreased.
 
 
 ### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/tree/master/DL_ICP2/Source%20Code)
