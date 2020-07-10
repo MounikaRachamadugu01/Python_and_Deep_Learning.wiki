@@ -16,18 +16,27 @@
 
 ## Task1&2:
 
+1. Using the history object in the source code, plot the loss and accuracy for both training data and validation data.
+2. Plot one of the images in the test data, and then do inferencing to check what isthe prediction of the model on that single image in the test data
+
 ### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/InputCode_Images/1%262.PNG]]
 
 ### Output:
 
+##### Task1:
+
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/Output_Images/1.PNG]]
+
+##### Task2:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/Output_Images/2.PNG]]
 
 
 ## Task3:
+
+We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
 
 ### Code:
 
@@ -38,6 +47,8 @@
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/Output_Images/3.PNG]]
 
 ## Task4:
+
+Run the same code without scaling the images, how the accuracy changes?
 
 ### Code:
 
