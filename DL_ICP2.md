@@ -46,7 +46,8 @@ We had used 2 hidden layers and Relu activation. Try to change the number of hid
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/Output_Images/3.PNG]]
 
-### Observation: 
+### Observation:
+ 
 It was observed that loss has been very slightly increased and accuracy has been very slightly decreased.
 
 ## Task4:
