@@ -38,6 +38,10 @@
 
 We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
 
+### Implementation:
+
+Added two more hidden layers with sigmoid activation.
+
 ### Code:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP2/Documentation/InputCode_Images/3.PNG]]
