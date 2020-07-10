@@ -1,4 +1,4 @@
-# Welcome to the Python_and_Deep_Learning DL ICP1 wiki by:
+# Welcome to the Python_and_Deep_Learning DL ICP2 wiki by:
 
 #### _Mounika Rachamadugu_
 
