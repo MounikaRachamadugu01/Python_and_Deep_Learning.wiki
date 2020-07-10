@@ -19,7 +19,7 @@
 1. Using the history object in the source code, plot the loss and accuracy for both training data and validation data.
 2. Plot one of the images in the test data, and then do inferencing to check what isthe prediction of the model on that single image in the test data
 
-### Implementation:
+### Implementation1&2:
 
 1. Loading the data and processing the data.
    Creating the model and evaluating the model to find loss and accuracy.
