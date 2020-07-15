@@ -15,8 +15,8 @@
 Neural Networks
 
 ### Task1:
+In the code provided,there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
 
-### Implementation:
 
 ### Code and Output:
 
@@ -26,7 +26,7 @@ Neural Networks
 
 ### Task2:
 
-### Implementation:
+Add embedding layer to the model, did you experience any improvement?
 
 ### Code and Output:
 
@@ -36,7 +36,8 @@ Neural Networks
 
 ### Task3:
 
-### Implementation:
+Apply the codeon 20_newsgroup data set we worked in the previous classesfromsklearn.datasets importfetch_20newsgroupsnewsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
+
 
 ### Code and Output:
 
@@ -44,7 +45,7 @@ Neural Networks
 
 ### Bonus Task1:
 
-### Implementation:
+Plot the loss and accuracy using history object
 
 ### Code and Output:
 
@@ -52,7 +53,7 @@ Neural Networks
 
 ### Bonus Task2:
 
-### Implementation:
+Predict over one sample of data and check what will be the prediction for that
 
 ### Code and Output:
 
