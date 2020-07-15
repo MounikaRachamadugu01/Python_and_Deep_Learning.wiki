@@ -20,6 +20,8 @@ Neural Networks
 
 ### Code and Output:
 
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/1.PNG]]
+
 ### Observation:
 
 ### Task2:
@@ -27,6 +29,8 @@ Neural Networks
 ### Implementation:
 
 ### Code and Output:
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/2.PNG]]
 
 ### Observation:
 
@@ -36,6 +40,7 @@ Neural Networks
 
 ### Code and Output:
 
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/3.PNG]]
 
 ### Bonus Task1:
 
@@ -43,6 +48,7 @@ Neural Networks
 
 ### Code and Output:
 
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/bonus1.PNG]]
 
 ### Bonus Task2:
 
@@ -50,6 +56,7 @@ Neural Networks
 
 ### Code and Output:
 
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/bonus2.PNG]]
 
 ### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/tree/master/DL_ICP3/SourceCode)
 
