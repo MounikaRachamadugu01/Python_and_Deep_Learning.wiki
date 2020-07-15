@@ -15,14 +15,10 @@
 Neural Networks
 
 ### Task1:
+
 In the code provided,there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
 
-
-### Code and Output:
-
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/1.PNG]]
-
-### Observation:
+### Implementation:
 
 #### Corrections in the given source code :
 
@@ -31,9 +27,20 @@ In the code provided,there are three mistake which stop the code to get run succ
 * Since the number of classes is three, the activation function in the output layer should be softmax as this works best for the multi class 
   classification.
 
+### Code and Output:
+
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/1.PNG]]
+
+
 ### Task2:
 
 Add embedding layer to the model, did you experience any improvement?
+
+### Implementation:
+
+Preparing the data for embedding layer, apply tokenization and calling the pads_sequence class.
+Then, Applying Encoding to the target column using labelEncoder() and then split the data into train and test based on the data.
+Then, adding embedded layer and apply flatten to get a compatible dense layer as the output of an embedding layer which is a two dimensional output.
 
 ### Code and Output:
 
@@ -43,17 +50,20 @@ Add embedding layer to the model, did you experience any improvement?
 
 
 ### Observation:
-Add embedding layer to the model, found decrease in the accuracy.
+
+From the above graphs, it was observed that adding embedding layer to the model, there is a decrease in the performance.
 
 ### Task3:
 
 Apply the codeon 20_newsgroup data set we worked in the previous classesfromsklearn.datasets importfetch_20newsgroupsnewsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
 
+### Implementation:
+
+Following the same procedure as done for the previous task, but here we are using 20newsgroup data and the changing the output neurons to 20.
 
 ### Code and Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/3.PNG]]
-
 
 ### Bonus Task:
 
