@@ -12,7 +12,7 @@
  _**Version Control**: Github_
 
 ## Overview of Lesson:  
-    Neural Networks
+Neural Networks
 
 ### Task1:
 
