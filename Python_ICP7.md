@@ -1,5 +1,5 @@
 
-# Welcome to the Python_and_Deep_Learning ICP6 wiki by:
+# Welcome to the Python_and_Deep_Learning ICP7 wiki by:
 
 #### _Mounika Rachamadugu_
 
