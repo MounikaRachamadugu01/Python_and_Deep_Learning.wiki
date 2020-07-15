@@ -59,7 +59,7 @@ Apply the codeon 20_newsgroup data set we worked in the previous classesfromskle
 
 ### Implementation:
 
-Following the same procedure as done for the previous task, but here we are using 20newsgroup data and the changing the output neurons to 20.
+Following the same procedure as done for the previous task, but here we are using 20newsgroup data and changing the output neurons to 20.
 
 ### Code and Output:
 
