@@ -40,6 +40,7 @@ Add embedding layer to the model, did you experience any improvement?
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/2.PNG]]
 
 ### Observation:
+Add embedding layer to the model, found decrease in the accuracy.
 
 ### Task3:
 
