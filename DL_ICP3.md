@@ -71,7 +71,7 @@ Plot the loss and accuracy using history object
 
 ### Implementation: 
 
-Graphs been plotted in for the history objects in Task1 and Task2.
+Graphs been plotted in for the history objects in Task1 and Task2 itself.
 
 ### Bonus Task2:
 
