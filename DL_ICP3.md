@@ -65,7 +65,15 @@ Following the same procedure as done for the previous task, but here we are usin
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/3.PNG]]
 
-### Bonus Task:
+### Bonus Task1: 
+
+Plot the loss and accuracy using history object 
+
+### Implementation: 
+
+Graphs been plotted in Task1 and Task2.
+
+### Bonus Task2:
 
 Predict over one sample of data and check what will be the prediction for that.
 
