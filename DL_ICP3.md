@@ -67,7 +67,7 @@ Following the same procedure as done for the previous task, but here we are usin
 
 ### Bonus Task:
 
-Plot the loss and accuracy using history object and Predict over one sample of data and check what will be the prediction for that.
+Predict over one sample of data and check what will be the prediction for that.
 
 ### Code and Output:
 
