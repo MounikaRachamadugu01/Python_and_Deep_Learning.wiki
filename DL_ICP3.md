@@ -51,15 +51,9 @@ Apply the codeon 20_newsgroup data set we worked in the previous classesfromskle
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/3.PNG]]
 
-### Bonus Task1:
-
-Plot the loss and accuracy using history object
-
-### Code and Output:
-
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP3/Documentation/Images/bonus1.PNG]]
 
-### Bonus Task2:
+### Bonus Task:
 
 Predict over one sample of data and check what will be the prediction for that
 
