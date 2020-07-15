@@ -24,6 +24,12 @@ In the code provided,there are three mistake which stop the code to get run succ
 
 ### Observation:
 
+#### Corrections in the given source code :
+
+* input_dim is not defined in the given source code which should be same as number of columns of the X_train after performing train test split, which is 2000.
+* The neurons in the output layer should be 3 as there are three classes (pos, neg, unsup) in the target column(label) of dataset.
+* The activation function in the output layer should be softmax as this works best for the multi class classification because the number of classes we have is three here.
+
 ### Task2:
 
 Add embedding layer to the model, did you experience any improvement?
