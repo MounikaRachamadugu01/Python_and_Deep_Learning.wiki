@@ -12,12 +12,43 @@
  _**Version Control**: Github_
 
 ## Overview of Lesson:  
-   #### Neural Networks
+    Neural Networks
 
-## Task:
+### Task1:
 
 ### Implementation:
 
+### Code and Output:
+
+### Observation:
+
+### Task2:
+
+### Implementation:
+
+### Code and Output:
+
+### Observation:
+
+### Task3:
+
+### Implementation:
+
+### Code and Output:
+
+
+### Bonus Task1:
+
+### Implementation:
+
+### Code and Output:
+
+
+### Bonus Task2:
+
+### Implementation:
+
+### Code and Output:
 
 
 ### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/tree/master/DL_ICP3/SourceCode)
