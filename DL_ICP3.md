@@ -51,7 +51,7 @@ Then, adding embedded layer and apply flatten to get a compatible dense layer as
 
 ### Observation:
 
-From the above graphs, it was observed that adding embedding layer to the model, there is a decrease in the performance.
+From the above graphs, it was observed that adding embedding layer to the model, there is a decrease in the performance (i.e increase in loss and decrease in accuracy).
 
 ### Task3:
 
