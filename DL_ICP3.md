@@ -26,9 +26,10 @@ In the code provided,there are three mistake which stop the code to get run succ
 
 #### Corrections in the given source code :
 
-* input_dim is not defined in the given source code which should be same as number of columns of the X_train after performing train test split, which is 2000.
-* The neurons in the output layer should be 3 as there are three classes (pos, neg, unsup) in the target column(label) of dataset.
-* The activation function in the output layer should be softmax as this works best for the multi class classification because the number of classes we have is three here.
+* input_dim is not defined in the given source code which is same as number of columns of the X_train after performing train test split, i.e 2000.
+* As there are three classes (pos, neg, unsup) in the target column(label) of dataset, the neurons in the output layer should be 3.
+* Since the number of classes is three, the activation function in the output layer should be softmax as this works best for the multi class 
+  classification.
 
 ### Task2:
 
