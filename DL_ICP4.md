@@ -70,8 +70,8 @@ Visualize Loss and Accuracy using the history object
 ### Implemenation:
 
 * Applying the train and test object to model.fit() to get history object.
-* Finding accuracy and validation accuracy and plotting the graph.
-* Finding loss and validation loss and plotting the graph.
+* Finding accuracy and validation accuracy using history object and plotting the graph.
+* Finding loss and validation loss using history object and plotting the graph.
 
 ### Code and Output:
 
