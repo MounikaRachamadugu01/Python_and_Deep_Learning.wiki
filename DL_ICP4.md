@@ -20,22 +20,18 @@ Follow the instruction given in ICP doc and then report how the performance chan
 
 ## Implemenation:
 
-* Importing required libraries keras, cifar10, numpy
-* Read the cifar10 data
-* Split the data into train and test
-* Change into float type and dividing it by 255to normalize the data.
-* Change the categorical data to numerical data.
-* Initializing the deep learning sequential model.
-* Adding below layers to the existing model
-* Adding Conv2D layer is activation: Relu output-shape 64 feature maps with a size of 3×3
+* Reading the cifar10 data
+* Splitting the data into train and test data
+* Changing to float type and dividing it by 255 to normalize the data.
+* Change the categorical data to numerical data with encoding.
+* Creating the Sequential model.
+* Adding Conv2D layer and activation: Relu output-shape 64 feature maps with a size of 3×3
 * Adding dropout layer 0.2
-* Adding Conv2D layer is activation: Relu output-shape 128 feature maps with a size of 3×3
+* Adding Conv2D layer and activation: Relu output-shape 128 feature maps with a size of 3×3
 * Adding MaxPooling2D layer of pool size (2,2)
-* Flatting the layer
-* No of neurons in the dense layer is 1024, activation: Relu and dropout of 0.2
-* No of neurons in the dense layer is 512, activation: Relu and dropout of 0.2
+* Applying Flattening on the layer
 * Adding a final layer of softmax to generate the predicted outputs.
-
+* Finding the accuracy score
 
 ## Code and Output:
 
@@ -47,7 +43,7 @@ Follow the instruction given in ICP doc and then report how the performance chan
 
 ### Observation:
 
-After adding the required layers given in the ICP, the accuracy have reduced to 48.34%. It is obvious that adding an extra layers with different feature maps, the complexity of the model increases reducing the accuracy.
+After adding the required layers given in the ICP, the accuracy have reduced to 48.34% which means that adding extra layers with different features, the complexity of the model increases and the accuracy decreases.
 
 ## Task2:
 
@@ -84,10 +80,10 @@ Program the question 2 using the saved model (.h5 model)
 
 ### Implemenation:
 
-Save the model from the question 1
-Get predicated value using model.predict by passing the test image
-Get predict class using model,predict_classes to the same test image
-Loop through the above steps for the range of 4
+* Save the model from the question 1
+* Get predicated value using model.predict by passing the test image
+* Get predict class using model,predict_classes to the same test image
+* Loop through the above steps for the range of 4
 
 
 ### Code and Output:
