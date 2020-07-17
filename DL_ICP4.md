@@ -25,13 +25,17 @@ Follow the instruction given in ICP doc and then report how the performance chan
 * Changing to float type and dividing it by 255 to normalize the data.
 * Change the categorical data to numerical data with encoding.
 * Creating the Sequential model.
-* Adding Conv2D layer and activation: Relu output-shape 64 feature maps with a size of 3×3
-* Adding dropout layer 0.2
-* Adding Conv2D layer and activation: Relu output-shape 128 feature maps with a size of 3×3
-* Adding MaxPooling2D layer of pool size (2,2)
+* Adding Conv2D layer and activation: Relu output-shape 64 feature maps with a size of 3×3.
+* Adding dropout layer 0.2.
+* Adding Conv2D layer and activation: Relu output-shape 128 feature maps with a size of 3×3.
+* Adding MaxPooling2D layer of pool size (2,2).
 * Applying Flattening on the layer
 * Adding a final layer of softmax to generate the predicted outputs.
-* Finding the accuracy score
+* Compiling the model.
+* Fitting the model.
+* Evaluating the model
+* Save the .h5 model.
+
 
 ## Code and Output:
 
@@ -51,9 +55,9 @@ Predict the first 4 image of the test data. Then, print the actual label for tho
 
 ### Implemenation:
 
-* Find predicated value using model.predict by passing the test image
-* Find predict class using model,predict_classes to the same test image
-* Loop through the above steps for the range of 4
+* Finding the predicated value using model.predict by passing the test image
+* Applying predict_classes to the same test image
+* Looping to get the 4 images.
 
 ### Code and Output:
 
@@ -65,10 +69,9 @@ Visualize Loss and Accuracy using the history object
 
 ### Implemenation:
 
-* Get the history object by passing the train and test object to model.fit()
-* Take accuracy and value_accuracy and plotted the graph.
-* For loss, take loss and loss values using the history object from given code to plot object.
-* Plotted graph for both loss and accuracy
+* Applying the train and test object to model.fit() to get history object.
+* Finding accuracy and val_accuracy and plotting the graph.
+* Finding loss and val_loss and plotting the graph.
 
 ### Code and Output:
 
@@ -80,11 +83,10 @@ Program the question 2 using the saved model (.h5 model)
 
 ### Implemenation:
 
-* Save the model from the question 1
-* Get predicated value using model.predict by passing the test image
-* Get predict class using model,predict_classes to the same test image
-* Loop through the above steps for the range of 4
-
+* Using saved the model from the question 1
+* Finding the predicated value using model.predict by passing the test image
+* Applying predict_classes to the same test image
+* Looping to get the 4 images.
 
 ### Code and Output:
 
