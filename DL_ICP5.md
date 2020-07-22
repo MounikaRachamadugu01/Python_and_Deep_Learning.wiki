@@ -18,8 +18,6 @@ Types in ANNs and Recurrent Neural Network.
 
 Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
 
-## Implementation:
-
 ### Code and Output:
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP5/Screenshots/1.1.PNG]]
@@ -34,11 +32,9 @@ Save the model and use the saved model to predict on new text data (ex, “A lot
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP5/Screenshots/1.6.PNG]]
 
-### Task2:
+## Task2:
 
 Apply GridSearchCV on the source code provided in the class.
-
-### Implementation:
 
 ### Code and Output:
 
@@ -47,8 +43,6 @@ Apply GridSearchCV on the source code provided in the class.
 ## Task3:
 
 Apply the code on spamdata set availablein thesourcecode (text classification on the spam.csvdata set)
-
-## Implementation:
 
 #### Code and Output:
 
