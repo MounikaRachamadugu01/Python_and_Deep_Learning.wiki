@@ -25,7 +25,7 @@ Save the model and use the saved model to predict on new text data (ex, “A lot
 * Applying tokenizer and also fit to text and text to sequence methods on the data. 
 * Creating the sequential model. 
 * Applying encoder and split it into test and train data. 
-* Calling the model fit on the train data and calculating accuracy and loss.
+* Calling the model fit on the train data and calculating accuracy.
 * Also plotted accuracy and loss for the history object of this task as part of bonus task.
 
 ### Code and Output:
@@ -48,11 +48,10 @@ Apply GridSearchCV on the source code provided in the class.
 
 ### Implementation: 
 
-Applying the same steps as task 1 except the model used is KerasClassifier.
-Using the grid search CV to find out the best hyper parameters to train the model. 
-Creating the Grid Search Model and fitting the model on the train data. 
-Finding the accuracy for the parameters.
-
+* Applying the same steps as task 1 except the model used is KerasClassifier.
+* Using the grid search CV to find out the best hyper parameters to train the model. 
+* Creating the Grid Search Model and fitting the model on the train data. 
+* Finding the best score for the parameters.
 
 ### Code and Output:
 
@@ -60,11 +59,11 @@ Finding the accuracy for the parameters.
 
 ## Task3:
 
-Apply the code on spamdata set availablein thesourcecode (text classification on the spam.csvdata set)
+Apply the code on spam data set available in the sourcecode (text classification on the spam.csv data set)
 
 ### Implementation: 
 
-Applying the same procedure as in task1 except the data set used is spam data set to find the accuracy and loss.
+Applying the same steps as in task 1 except the data set used is spam data set to find the accuracy.
 
 #### Code and Output:
 
