@@ -32,6 +32,8 @@ Save the model and use the saved model to predict on new text data (ex, “A lot
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP5/Screenshots/1.5.PNG]]
 
+[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP5/Screenshots/1.6.PNG]]
+
 ### Task2:
 
 Apply GridSearchCV on the source code provided in the class.
@@ -63,11 +65,7 @@ Apply the code on spamdata set availablein thesourcecode (text classification on
 
 Visualize Loss and Accuracy on the Tensorboard
 
-### Implementation:
-
 ### Code and Output:
-
-[[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP5/Screenshots/1.6.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP5/Screenshots/3.5.PNG]]
 
