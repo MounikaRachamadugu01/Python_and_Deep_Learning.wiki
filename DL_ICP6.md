@@ -38,11 +38,11 @@ Repeat the question 2 on the denoisening autoencoder
 
 #### Implementation:
 
-Adding noise factor of 0.5 to the train and test data. 
-Creating the decoder model.
-Compiling the auto encoder model. 
-Creating train and test data and splitting it. 
-Fitting the autoencoder model and creating the history object with 5 epochs. Then using autoencoder to predict the data on test data.
+* Adding noise factor of 0.5 to the train and test data. 
+* Creating the decoder model.
+* Compiling the auto encoder model. 
+* Creating train and test data and splitting it. 
+* Fitting the autoencoder model and creating the history object with 5 epochs. Then using autoencoder to predict the data on test data.
 
 #### Code and Output:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP6/Documentation/Screenshots/5.PNG]]
