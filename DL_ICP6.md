@@ -23,6 +23,7 @@ Types and Applications of Autoencoders
 
 * Importing the required libraries. 
 * Creating the encoding model. Adding one more hidden layer with relu activation.
+* Creating the decoder model.
 * Compiling the auto encoder model. 
 * Creating train and test data and splitting it. 
 * Fitting the autoencoder model and creating the history object with 5 epochs. Then using autoencoder to predict the data on test data.
