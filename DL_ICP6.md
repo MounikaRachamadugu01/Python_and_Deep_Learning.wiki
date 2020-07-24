@@ -21,12 +21,12 @@ Types and Applications of Autoencoders
 
 #### Implementation:
 
-Importing the required libraries. 
-Creating the encoding model. Adding one more hidden layer with relu activation.
-Creating the decoder model. Compile the auto encoder model. 
-Creating train and test data and splitting it. 
-Fitting the autoencoder model and creating the history object with 5 epochs. Then using autoencoder to predict the data on test data.
-Plotting 10 images of original and reconstruction ones.
+* Importing the required libraries. 
+* Creating the encoding model. Adding one more hidden layer with relu activation.
+* Compiling the auto encoder model. 
+* Creating train and test data and splitting it. 
+* Fitting the autoencoder model and creating the history object with 5 epochs. Then using autoencoder to predict the data on test data.
+* Plotting 10 images of original and reconstruction ones.
 
 
 #### Code and Output:
@@ -53,8 +53,9 @@ plot loss and accuracy using the history object
 #### Implementation:
 
 Plotting the loss and accuracy plots for both task 1 and 2 using the respective history object by passing the train and test object to model.fit(). 
-For plotting accuracy, taking accuracy and validation_accuracy values.. 
-For plotting loss, taking loss and validation_loss values.
+
+* For plotting accuracy, taking accuracy and validation_accuracy values.. 
+* For plotting loss, taking loss and validation_loss values.
 
 #### Code and Output:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP6/Documentation/Screenshots/3.PNG]]
@@ -65,8 +66,8 @@ For plotting loss, taking loss and validation_loss values.
 Visualize the compressed version of the input data in the middle layer
 
 #### Implementation:
-Creating encoder images using test data with predict method. 
-Plotting the images for test data and encoded image data.
+* Creating encoder images using test data with predict method. 
+* Plotting the images for test data and encoded image data.
 
 #### Code and Output:
 [[https://github.com/MounikaRachamadugu01/Python_and_Deep_Learning/blob/master/DL_ICP6/Documentation/Screenshots/4.PNG]]
